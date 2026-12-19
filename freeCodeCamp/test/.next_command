@@ -105,3 +105,4 @@ ls --color=auto
 touch roboto.font
 tpoch lato.font
 touch lato.font
+touch menlo.font

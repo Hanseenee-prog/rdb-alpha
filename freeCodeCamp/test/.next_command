@@ -48,3 +48,4 @@ cd \freeCodeCamp
 cd freeCodeCamp
 cd /workspace/project/freeCodeCamp
 pwd
+ls --color=auto

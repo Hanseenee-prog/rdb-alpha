@@ -249,3 +249,5 @@ echo I made this boilerplate >> README.ms
 touch README.md
 echo I made this boilerplate >> README.md
 more README.md
+echo from the command line >> README.ms
+echo from the command line >> README.md

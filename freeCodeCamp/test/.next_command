@@ -223,3 +223,4 @@ find
 mkdir client/assets/fonts
 touch client/assets/icons/roboto-bold.woff
 touch client/assets/fonts/roboto-bold.woff
+touch client/assets/fonts/roboto-light.woff

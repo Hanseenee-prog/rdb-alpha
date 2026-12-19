@@ -236,3 +236,4 @@ rm --help
 rmdir -r
 rm -r fonts
 ls --color=auto
+touch package.json

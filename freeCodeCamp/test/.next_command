@@ -62,3 +62,4 @@ cd ..
 cd workspace/project/node_modules
 cd freeCodeCamp
 cd node_modules
+ls --color=auto

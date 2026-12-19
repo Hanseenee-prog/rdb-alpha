@@ -195,3 +195,22 @@ rm background.jpg
 cd ..
 rmdir images
 ls --color=auto
+mkdir assets/icons
+cd assets
+cd client/assets/icons
+cd client
+cd assets
+mkdir icons
+__vsc_prompt_cmd_original
+ls --color=auto
+cd ..
+cd ..
+cd client/assers
+cd client/assets
+ls --color=auto
+rmdir icons
+ls --color=auto
+cd ..
+cd .
+cd ..
+mkdir client/assets/icons

@@ -57,3 +57,8 @@ ls --color=auto
 more package.json
 clear
 ls --color=auto
+cd workspace/project/node_modules
+cd ..
+cd workspace/project/node_modules
+cd freeCodeCamp
+cd node_modules

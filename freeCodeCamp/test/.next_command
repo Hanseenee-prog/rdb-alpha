@@ -103,3 +103,5 @@ touch header.png
 touch footer.jpeg
 ls --color=auto
 touch roboto.font
+tpoch lato.font
+touch lato.font

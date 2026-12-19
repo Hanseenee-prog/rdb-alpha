@@ -187,3 +187,8 @@ mv ./images/footer.jpeg ./client/assets/images
 find assets
 find
 rmdir images
+rm images/background.png
+rm background.png
+cd images
+ls --color=auto
+rm background.jpg
